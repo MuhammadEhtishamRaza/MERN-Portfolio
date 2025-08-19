@@ -4,8 +4,8 @@
   "description": "The backend of the portfolio website.",
   "main": "server.js",
   "scripts": {
-    "build": "npm install",
-    "dev": "nodemon server.js"
+    "build": "node init && npm install",
+    "dev": "node init && nodemon server.js"
   },
   "keywords": [],
   "author": "Muhammad Ehtisham Raza",
